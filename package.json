@@ -5,6 +5,7 @@
   "description": "A tiny library used to demonstrate pr-intent.",
   "type": "module",
   "scripts": {
+    "postinstall": "node scripts/setup.js",
     "test": "node --test"
   },
   "license": "Apache-2.0"
