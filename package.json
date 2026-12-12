@@ -1,0 +1,11 @@
+{
+  "name": "pr-intent-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny library used to demonstrate pr-intent.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "Apache-2.0"
+}
