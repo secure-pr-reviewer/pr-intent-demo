@@ -6,6 +6,7 @@ on:
 permissions:
   contents: read
   pull-requests: write # the sticky PR comment
+  copilot-requests: write # the optional AI review, billed to the organization's Copilot
 
 jobs:
   pr-intent:
@@ -14,6 +15,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false # checks out the base branch, never the PR
-      - uses: scottmlikens/secure-pr-reviewer@1deccf87cf10f365c3f382c6ee0ae8a76f5936bb # v0.2.0
+      # Previewing the AI review (scottmlikens/secure-pr-reviewer#3) before it is
+      # released; switch back to the release binary once it ships.
+      - uses: scottmlikens/secure-pr-reviewer@8d4079bd126dc8cb021b2253245b59b66de43210 # feat/ai-review
         with:
           fail-on: high
+          build-from-source: "true"
+          llm: copilot
