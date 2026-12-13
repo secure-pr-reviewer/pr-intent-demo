@@ -1,6 +1,6 @@
 # pr-intent demo
 
-This repository demonstrates [pr-intent](https://github.com/scottmlikens/secure-pr-reviewer), a required check that fails pull requests which do more than they say.
+This repository demonstrates [pr-intent](https://github.com/scottmlikens/secure-pr-reviewer), a required check that fails pull requests which do more than they say. To use it in your own repository, get it from the [GitHub Marketplace](https://github.com/marketplace/actions/pr-intent).
 
 It contains a tiny Node library and two workflows:
 
