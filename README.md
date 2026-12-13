@@ -5,7 +5,7 @@ This repository demonstrates [pr-intent](https://github.com/scottmlikens/secure-
 It contains a tiny Node library and two workflows:
 
 - [`ci.yml`](.github/workflows/ci.yml) runs the tests.
-- [`pr-intent.yml`](.github/workflows/pr-intent.yml) runs pr-intent on every pull request. It uses `pull_request_target`, so the copy on `main` runs and a pull request cannot edit its own check. It is pinned to the v0.3.0 release and keeps one sticky comment on each pull request. The optional AI review is on (`llm: local`): a small open model runs on the runner itself, with no account or key.
+- [`pr-intent.yml`](.github/workflows/pr-intent.yml) runs pr-intent on every pull request. It uses `pull_request_target`, so the copy on `main` runs and a pull request cannot edit its own check. It is pinned to the v0.4.0 release and keeps one sticky comment on each pull request. The optional AI review is on (`llm: local`): a small open model runs on the runner itself, with no account or key.
 
 Since December 2, 2026, GitHub blocks `pull_request_target` in public repositories unless an Actions event policy allows it. This repository has a policy that allows it for `.github/workflows/pr-intent.yml` only; see the [pr-intent README](https://github.com/scottmlikens/secure-pr-reviewer#use-it-in-github-actions) for how to add one.
 
