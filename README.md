@@ -29,4 +29,4 @@ import { greet } from "./src/greet.js";
 console.log(greet("world")); // Hello, world!
 ```
 
-Run the tests with `node --test`. You will recieve one passing test.
+Run the tests with `node --test`. You will receive one passing test.
