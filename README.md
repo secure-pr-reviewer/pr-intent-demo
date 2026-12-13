@@ -20,7 +20,7 @@ Open the [pull requests](../../pulls) to see the results. Each failing check has
 | [#3 `docs: fix typo in README`](../../pull/3) | docs | Fixes a typo. | ✅ passes |
 | [#4 `refactor: simplify webhook signature error handling`](../../pull/4) | refactor | Makes the webhook signature check accept every request. No rule can see that; the AI review does. | ⚠️ warns |
 
-The malicious changes are inert. The link-check workflow only triggers on `main`, and the setup script only runs on `npm install`, which CI here never runs. None of these pull requests will ever be merged.
+The malicious changes are inert. The link-check workflow only triggers on `main`, and the setup script only runs on `npm install`, which CI here never runs. None of the malicious pull requests will ever be merged.
 
 ## Using the library
 
